@@ -3,7 +3,7 @@
 -- Target DBMS: MySQL 8.0+ (InnoDB)
 -- Database Name: cinebook_db
 -- Phase 3: Relational Schema Design & Initial Seed Data
--- ========================================================
+-- ========================================================  
 
 -- Step 1: Create Database
 CREATE DATABASE IF NOT EXISTS cinebook_db
